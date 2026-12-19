@@ -1,2 +1,2 @@
 # scan
-Scan QR_Bảcode
+Scan QR_Barcode
